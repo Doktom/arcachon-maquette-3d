@@ -2,6 +2,8 @@
 
 Tableau 3D léger d'Arcachon (carré d'environ 3 km, port en haut), dans un cadre noir.
 
+**Voir la maquette : https://doktom.github.io/arcachon-maquette-3d/**
+
 - `index.html` : visionneuse (Three.js chargé depuis jsDelivr, connexion nécessaire).
 - `arcachon.glb` : le modèle 3D seul. Unités en mètres.
 - `arcachon.js` : le même modèle, embarqué pour la page.
